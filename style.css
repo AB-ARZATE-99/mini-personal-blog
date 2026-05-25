@@ -1,0 +1,26 @@
+* 1. Selector Universal (*) */
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #059669; 
+}
+
+.post {
+    background-color: #f1f5f9; 
+    border: 2px solid #cbd5e1; 
+    padding: 20px;             
+    margin: 20px auto;         
+    width: 80%;                
+    max-width: 500px;          
+    
+    /* Punto Extra */
+    border-radius: 12px;       
+}
+
+#footer {
+    color: #64748b;            
+    font-size: 0.9rem;         
+}
